@@ -1,0 +1,122 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:containers:crun:*:*:*:*:*:*:*:*",
+      "reason": "github containers/crun"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:crun:crun:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "git",
+      "go-md2man",
+      "libcap-devel",
+      "libgcrypt-devel",
+      "libseccomp-devel",
+      "libselinux-devel",
+      "libtool",
+      "make",
+      "pkg-config",
+      "protobuf-c-devel",
+      "python3",
+      "systemd-devel",
+      "yajl-devel"
+    ],
+    "Requires": [
+      "glibc",
+      "libcap",
+      "libseccomp",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/crun@1.26-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9f63bf4f792e6dbbff8e5cebb7f8bb32d5e8e3fef1fe276a4d60768efa7395a6",
+  "metadata_format": 2,
+  "package_dir": "crun",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/crun.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "crun-1.26.tar.gz",
+        "gost12": "692ceabcc176e44d3acd5d76046fb9730ff68dcb78fa18874d817a54b509e388",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "crun-1.26.tar.gz",
+        "remote_url": "https://github.com/containers/crun/releases/download/1.26/crun-1.26.tar.gz",
+        "sha256": "32211d0160ac092a71d1b0623232342d627dd601913a1fbb552d7d7d5b99bcc1",
+        "size": 1936822,
+        "token": "https://github.com/containers/crun/releases/download/1.26/crun-1.26.tar.gz",
+        "wanted": "crun-1.26.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.26-1",
+    "gost12": "1aa4b5c8bd7594e04c5f3b2f986dcd8ab1ffa4dba8e91b538b1359ef2f23a7ac",
+    "license": "GPL-2.0-only",
+    "name_tag": "crun",
+    "preprocessed_sha256": "007e66506bb0a101a301986177dea6885d1b9fe2d9478ae4f38e628858e7699f",
+    "release": "1",
+    "sha256": "c7c2dd88b405ef598b975c01e4da5cdeeb42737759fb51dd1553e8ec51f51cb0",
+    "summary": "OCI runtime written in C",
+    "url": "https://github.com/containers/crun",
+    "version": "1.26"
+  },
+  "upstream_hints": {
+    "github": [
+      "containers/crun"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

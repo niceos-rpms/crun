@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/containers/crun"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "crun",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "crun"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.26-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c7c2dd88b405ef598b975c01e4da5cdeeb42737759fb51dd1553e8ec51f51cb0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9f63bf4f792e6dbbff8e5cebb7f8bb32d5e8e3fef1fe276a4d60768efa7395a6"
+        }
+      ],
+      "purl": "pkg:rpm/crun@1.26-1",
+      "type": "library",
+      "version": "1.26-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "32211d0160ac092a71d1b0623232342d627dd601913a1fbb552d7d7d5b99bcc1"
+        }
+      ],
+      "name": "crun-1.26.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/containers/crun/releases/download/1.26/crun-1.26.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "crun-1.26.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/containers/crun"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "crun",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "crun"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.26-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c7c2dd88b405ef598b975c01e4da5cdeeb42737759fb51dd1553e8ec51f51cb0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9f63bf4f792e6dbbff8e5cebb7f8bb32d5e8e3fef1fe276a4d60768efa7395a6"
+        }
+      ],
+      "purl": "pkg:rpm/crun@1.26-1",
+      "type": "library",
+      "version": "1.26-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
