@@ -1,6 +1,8 @@
 {
   "actions": [
-    "source_added:crun-1.26.tar.gz",
+    "source_added:crun-1.27.1.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
     "lock_written",
     "metadata_written"
   ],
@@ -13,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "1.26-1",
+        "changed": true,
+        "new": "1.27.1-1",
         "old": "1.26-1"
       },
       "name": {
@@ -28,29 +30,31 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "1.26",
+        "changed": true,
+        "new": "1.27.1",
         "old": "1.26"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "crun-1.27.1.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "crun-1.26.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
       "changed_vs_lock": true,
-      "dst_sha256": "d4fc7130b76be715cf137cdf9d0eee07d0486009d154feb564ebce1efe2d099b",
+      "dst_sha256": "53ed9e1617d1457fa97709a3a2694d7d3885192b53095134b4312ef6ada03cff",
       "exists_in_core": true,
-      "new_sha256": "d4fc7130b76be715cf137cdf9d0eee07d0486009d154feb564ebce1efe2d099b",
-      "old_lock_sha256": "c7c2dd88b405ef598b975c01e4da5cdeeb42737759fb51dd1553e8ec51f51cb0"
+      "new_sha256": "53ed9e1617d1457fa97709a3a2694d7d3885192b53095134b4312ef6ada03cff",
+      "old_lock_sha256": "d4fc7130b76be715cf137cdf9d0eee07d0486009d154feb564ebce1efe2d099b"
     },
     "spec_file": "crun.spec",
     "status": "existing"
@@ -63,5 +67,5 @@
   },
   "mode": "update",
   "package": "crun",
-  "run_id": "20260524T164021Z"
+  "run_id": "20260524T164606Z"
 }

@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.26-1"
+          "value": "1.27.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "d4fc7130b76be715cf137cdf9d0eee07d0486009d154feb564ebce1efe2d099b"
+          "value": "53ed9e1617d1457fa97709a3a2694d7d3885192b53095134b4312ef6ada03cff"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "8933c6c6d2ddf4638d364df1714eb0ace15e044754ac4914f834e10b66c91318"
+          "value": "33e2dbf2052a8e9191223ac8683ce91f436791ee5d66ddb9c1066795c3641da6"
         }
       ],
-      "purl": "pkg:rpm/crun@1.26-1",
+      "purl": "pkg:rpm/crun@1.27.1-1",
       "type": "library",
-      "version": "1.26-1"
+      "version": "1.27.1-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "32211d0160ac092a71d1b0623232342d627dd601913a1fbb552d7d7d5b99bcc1"
+          "content": "be7a71c455c918bbab0c03de64cf5ce4693c7164821ab3dce0bb0f579216e8f0"
         }
       ],
-      "name": "crun-1.26.tar.gz",
+      "name": "crun-1.27.1.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/containers/crun/releases/download/1.26/crun-1.26.tar.gz"
+          "value": "https://github.com/containers/crun/releases/download/1.27.1/crun-1.27.1.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "crun-1.26.tar.gz"
+          "value": "crun-1.27.1.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.26-1"
+          "value": "1.27.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "d4fc7130b76be715cf137cdf9d0eee07d0486009d154feb564ebce1efe2d099b"
+          "value": "53ed9e1617d1457fa97709a3a2694d7d3885192b53095134b4312ef6ada03cff"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "8933c6c6d2ddf4638d364df1714eb0ace15e044754ac4914f834e10b66c91318"
+          "value": "33e2dbf2052a8e9191223ac8683ce91f436791ee5d66ddb9c1066795c3641da6"
         }
       ],
-      "purl": "pkg:rpm/crun@1.26-1",
+      "purl": "pkg:rpm/crun@1.27.1-1",
       "type": "library",
-      "version": "1.26-1"
+      "version": "1.27.1-1"
     },
     "tools": [
       {

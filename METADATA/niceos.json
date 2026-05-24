@@ -43,7 +43,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/crun@1.26-1"
+    "purl_rpm": "pkg:rpm/crun@1.27.1-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -54,12 +54,12 @@
   },
   "last_diff_summary": {
     "has_changes": true,
-    "sources_added": 0,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
+    "sources_removed": 1,
     "spec_changed": true
   },
-  "lock_sha256": "8933c6c6d2ddf4638d364df1714eb0ace15e044754ac4914f834e10b66c91318",
+  "lock_sha256": "33e2dbf2052a8e9191223ac8683ce91f436791ee5d66ddb9c1066795c3641da6",
   "metadata_format": 2,
   "package_dir": "crun",
   "package_dir_policy": "spec-basename",
@@ -81,16 +81,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "crun-1.26.tar.gz",
-        "gost12": "692ceabcc176e44d3acd5d76046fb9730ff68dcb78fa18874d817a54b509e388",
+        "dst_name": "crun-1.27.1.tar.gz",
+        "gost12": "6439f23b788dbd19a9eadb8adc93beba3378ad445c5155d9e75727593b585a20",
         "index": 0,
         "kind": "Source",
-        "pool_path": "crun-1.26.tar.gz",
-        "remote_url": "https://github.com/containers/crun/releases/download/1.26/crun-1.26.tar.gz",
-        "sha256": "32211d0160ac092a71d1b0623232342d627dd601913a1fbb552d7d7d5b99bcc1",
-        "size": 1936822,
-        "token": "https://github.com/containers/crun/releases/download/1.26/crun-1.26.tar.gz",
-        "wanted": "crun-1.26.tar.gz"
+        "pool_path": "crun-1.27.1.tar.gz",
+        "remote_url": "https://github.com/containers/crun/releases/download/1.27.1/crun-1.27.1.tar.gz",
+        "sha256": "be7a71c455c918bbab0c03de64cf5ce4693c7164821ab3dce0bb0f579216e8f0",
+        "size": 1932932,
+        "token": "https://github.com/containers/crun/releases/download/1.27.1/crun-1.27.1.tar.gz",
+        "wanted": "crun-1.27.1.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -99,16 +99,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "1.26-1",
-    "gost12": "7caf3669389347c2cb67229948399db999aff429f06678cfc9fa4450bd8474d4",
+    "evr": "1.27.1-1",
+    "gost12": "fc6f9566c2fca859da7a8525e77a563ba83e569a0f9b4ad2f371e272c7dd2331",
     "license": "GPL-2.0-only",
     "name_tag": "crun",
-    "preprocessed_sha256": "b4a0f2fff8ea07c8bd30b78b6d488d40b587ac25056fa04cf22253bf6e2daabe",
+    "preprocessed_sha256": "3e1a49dc04263cd6447c34cc284ded6b581436df19abae90901243ead955cbf9",
     "release": "1",
-    "sha256": "d4fc7130b76be715cf137cdf9d0eee07d0486009d154feb564ebce1efe2d099b",
+    "sha256": "53ed9e1617d1457fa97709a3a2694d7d3885192b53095134b4312ef6ada03cff",
     "summary": "OCI runtime written in C",
     "url": "https://github.com/containers/crun",
-    "version": "1.26"
+    "version": "1.27.1"
   },
   "upstream_hints": {
     "github": [
