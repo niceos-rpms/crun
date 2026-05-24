@@ -1,5 +1,5 @@
 Name:           crun
-Version:        1.26
+Version:        1.27.1
 Release:        1%{?dist}
 Summary:        OCI runtime written in C
 Summary(ru):    OCI-рантайм на языке C
@@ -68,5 +68,14 @@ rm -f %{buildroot}%{_prefix}/lib/*.la \
 %{_mandir}/*
 
 %changelog
+* Sun May 24 2026 NiceOS Team <support@niceos.ru> - 1.27.1-1
+- EN: * Update crun to 1.27.1.
+* Refresh upstream source snapshot and metadata.
+* Upstream fixes include bind-mount propagation, AppArmor handling in user namespaces, recursive cgroup cleanup, startup on non-standard cgroup mounts when cgroups are disabled, and read-only container /dev/console handling; krun passt networking support added.
+- RU: * Обновить crun до версии 1.27.1.
+* Обновить исходный снимок и метаданные upstream.
+* В upstream исправлены: распространение bind-mount, обработка профиля AppArmor в user namespace, рекурсивная очистка cgroup, запуск на нестандартных mount-ах cgroup при отключённых cgroups, а также ошибка /dev/console в read-only контейнерах; добавлена поддержка passt-сети для krun.
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 1.23.1-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
