@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "crun.spec",
-    "gost12": "1aa4b5c8bd7594e04c5f3b2f986dcd8ab1ffa4dba8e91b538b1359ef2f23a7ac",
-    "preprocessed_sha256": "007e66506bb0a101a301986177dea6885d1b9fe2d9478ae4f38e628858e7699f",
-    "sha256": "c7c2dd88b405ef598b975c01e4da5cdeeb42737759fb51dd1553e8ec51f51cb0"
+    "gost12": "7caf3669389347c2cb67229948399db999aff429f06678cfc9fa4450bd8474d4",
+    "preprocessed_sha256": "b4a0f2fff8ea07c8bd30b78b6d488d40b587ac25056fa04cf22253bf6e2daabe",
+    "sha256": "d4fc7130b76be715cf137cdf9d0eee07d0486009d154feb564ebce1efe2d099b"
   }
 }

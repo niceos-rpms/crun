@@ -53,13 +53,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
+    "has_changes": true,
     "sources_added": 0,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
-    "spec_changed": false
+    "spec_changed": true
   },
-  "lock_sha256": "9f63bf4f792e6dbbff8e5cebb7f8bb32d5e8e3fef1fe276a4d60768efa7395a6",
+  "lock_sha256": "8933c6c6d2ddf4638d364df1714eb0ace15e044754ac4914f834e10b66c91318",
   "metadata_format": 2,
   "package_dir": "crun",
   "package_dir_policy": "spec-basename",
@@ -100,12 +100,12 @@
   "spec": {
     "epoch": null,
     "evr": "1.26-1",
-    "gost12": "1aa4b5c8bd7594e04c5f3b2f986dcd8ab1ffa4dba8e91b538b1359ef2f23a7ac",
+    "gost12": "7caf3669389347c2cb67229948399db999aff429f06678cfc9fa4450bd8474d4",
     "license": "GPL-2.0-only",
     "name_tag": "crun",
-    "preprocessed_sha256": "007e66506bb0a101a301986177dea6885d1b9fe2d9478ae4f38e628858e7699f",
+    "preprocessed_sha256": "b4a0f2fff8ea07c8bd30b78b6d488d40b587ac25056fa04cf22253bf6e2daabe",
     "release": "1",
-    "sha256": "c7c2dd88b405ef598b975c01e4da5cdeeb42737759fb51dd1553e8ec51f51cb0",
+    "sha256": "d4fc7130b76be715cf137cdf9d0eee07d0486009d154feb564ebce1efe2d099b",
     "summary": "OCI runtime written in C",
     "url": "https://github.com/containers/crun",
     "version": "1.26"
